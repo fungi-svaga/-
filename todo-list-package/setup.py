@@ -7,7 +7,7 @@ setup(
     version='1.0.0',
     packages=find_packages("."),
     scripts=["bin/task_main.py"],
-    url='',
+    url='https://github.com/fungi-svaga/-/tree/main/todo-list-package',
     license='MIT',
     author='Зевакин Ростислав Андреевич',
     author_email='zevakin.ra@edu.spbstu.ru',
